@@ -24,6 +24,12 @@
    ```
    * *No requiere instalar ningún programa ni bibliotecas externas. Funciona directamente.*
 
+> [!NOTE]
+> **Aviso de Windows Defender / SmartScreen:**
+> Al ser un juego independiente sin un certificado corporativo de pago ($400/año), Windows SmartScreen puede mostrar una pantalla preventiva azul (*"Windows protegió su PC"*).
+> Para ejecutar el juego, haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"**. El juego es 100% seguro y libre de malware.
+
+
 ---
 
 ## 📖 Sinopsis

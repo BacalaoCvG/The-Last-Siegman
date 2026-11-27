@@ -6,10 +6,20 @@
 Survival Horror 2D Retro ambientado en la Mansión Siegman.
 
 ------------------------------------------------------------
-1. CÓMO JUGAR
+1. CÓMO JUGAR Y AVISO DE WINDOWS DEFENDER
 ------------------------------------------------------------
 Simplemente haz doble clic en "The Last Siegman.exe".
 El juego se ejecutará directamente sin necesidad de instalar nada.
+
+NOTA SOBRE WINDOWS DEFENDER / SMARTSCREEN:
+Al ser un juego independiente sin certificado de firma de pago,
+Windows SmartScreen puede mostrar una pantalla azul preventiva:
+"Windows protegió su PC - Aplicación no reconocida".
+
+Para iniciar el juego:
+1. Haz clic en "Más información" (More info).
+2. Haz clic en el botón "Ejecutar de todas formas" (Run anyway).
+(El juego es 100% seguro y libre de malware).
 
 ------------------------------------------------------------
 2. CONTROLES

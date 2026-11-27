@@ -1,0 +1,100 @@
+# The Last Siegman
+
+<p align="center">
+  <img src="media/icon.jpg" alt="The Last Siegman Cover" width="320"/>
+</p>
+
+<p align="center">
+  <b>Un intenso Survival Horror 2D retro ambientado en la siniestra Mansión Siegman.</b><br>
+  <i>Desarrollado en Godot Engine 4. Compatible con Windows 10 y Windows 11.</i>
+</p>
+
+---
+
+## 📥 Descarga y Cómo Jugar (Windows)
+
+1. **Descarga el juego:**
+   * Descarga el archivo [`The_Last_Siegman_v1.0.0_Windows.zip`](The_Last_Siegman_v1.0.0_Windows.zip) incluido en este repositorio (o desde la sección de **Releases**).
+2. **Descomprime el archivo ZIP:**
+   * Haz clic derecho sobre el archivo descargado y selecciona **Extraer todo...** (o usa WinRAR / 7-Zip).
+3. **¡A jugar!:**
+   * Entra en la carpeta extraída y haz doble clic sobre:
+   ```text
+   The Last Siegman.exe
+   ```
+   * *No requiere instalar ningún programa ni bibliotecas externas. Funciona directamente.*
+
+---
+
+## 📖 Sinopsis
+
+La Mansión Siegman, una imponente finca aislada durante décadas, oculta un oscuro secreto que amenaza con propagarse más allá de sus muros. Cuando las comunicaciones se cortan y las patrullas desaparecen en las inmediaciones, te adentras en el complejo para descubrir el trágico destino que consumió a la familia Siegman.
+
+Avanza a través de salones en penumbra, laboratorios subterráneos, túneles de drenaje y patios infestados mientras administras cada bala y te enfrentas a abominaciones mutantes.
+
+---
+
+## 🕹️ Características Principales
+
+* 🕯️ **Modo Campaña (10 Capítulos):** Una experiencia narrativa de horror clásica con progresión, puzzles tácticos, notas de lore, trampas ambientales y letales combates contra jefes.
+* 🧟 **Modo Supervivencia por Oleadas:** Resiste a hordas incesantes en una arena cerrada. Gana dinero por cada baja para comprar munición, suministros médicos y armas pesadas en el terminal central.
+* 🧬 **Sistema de Talentos Siegman (10 Perks):** Desbloquea ventajas tácticas al completar capítulos y equipa hasta 3 mejoras simultáneas en Campaña y Supervivencia (recarga rápida, resistencia a daño, munición de inicio, esquiva ágil, entre otras).
+* 🔫 **Arsenal Variado:**
+  * **Pistola 9mm:** Precisa y confiable, ideal para conservar cartuchos.
+  * **Escopeta de Cañón Doble:** Destructiva a corta distancia, ideal para dispersar multitudes.
+  * **Rifle de Asalto Táctico:** Potencia de fuego continua para neutralizar amenazas acorazadas.
+* ⚡ **Mecánicas Tácticas:** Linterna con batería administrable, dash / esquiva de emergencia con enfriamiento visual y retícula de puntería personalizada.
+* 🎵 **Diseño Sonoro y Visual Retro:** Gráficos pixel-art detallados, iluminación 2D en tiempo real y efectos de sonido viscerales.
+
+---
+
+## 🎮 Controles
+
+| Acción | Control |
+|---|---|
+| **Moverse** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> |
+| **Apuntar** | Mover el **Ratón** |
+| **Disparar** | **Clic Izquierdo** |
+| **Linterna (Encender/Apagar)** | <kbd>F</kbd> |
+| **Recargar** | <kbd>R</kbd> |
+| **Esquiva / Dash táctico** | <kbd>Espacio</kbd> |
+| **Interactuar / Recoger objetos** | <kbd>E</kbd> |
+| **Pistola 9mm** | Tecla <kbd>1</kbd> |
+| **Escopeta** | Tecla <kbd>2</kbd> |
+| **Rifle de Asalto** | Tecla <kbd>3</kbd> |
+| **Cambio rápido de arma** | Rueda del Ratón |
+| **Pausa / Menú de Opciones** | <kbd>Escape</kbd> |
+
+---
+
+## 🖼️ Capturas de Pantalla
+
+<p align="center">
+  <img src="media/screenshot_1.png" width="45%" />
+  <img src="media/screenshot_2.png" width="45%" />
+</p>
+<p align="center">
+  <img src="media/screenshot_3.png" width="45%" />
+  <img src="media/screenshot_4.png" width="45%" />
+</p>
+<p align="center">
+  <img src="media/screenshot_5.png" width="45%" />
+  <img src="media/screenshot_6.png" width="45%" />
+</p>
+
+---
+
+## 💻 Requisitos del Sistema
+
+* **Sistema Operativo:** Windows 10 / Windows 11 (64-bit)
+* **Procesador:** Intel Core i3 o AMD equivalente (o superior)
+* **Memoria RAM:** 2 GB
+* **Gráficos:** Gráfica integrada o dedicada compatible con OpenGL 3.3+ / Vulkan Compatibility
+* **Almacenamiento:** 250 MB de espacio disponible
+
+---
+
+## 🛡️ Licencia y Distribución
+
+* Todos los derechos reservados © The Last Siegman.
+* Esta versión pública contiene el paquete ejecutable compilado para su distribución libre entre jugadores.

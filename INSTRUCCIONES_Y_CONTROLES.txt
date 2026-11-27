@@ -1,0 +1,50 @@
+============================================================
+              THE LAST SIEGMAN - GUÍA DE JUEGO
+============================================================
+
+¡Bienvenido a The Last Siegman!
+Survival Horror 2D Retro ambientado en la Mansión Siegman.
+
+------------------------------------------------------------
+1. CÓMO JUGAR
+------------------------------------------------------------
+Simplemente haz doble clic en "The Last Siegman.exe".
+El juego se ejecutará directamente sin necesidad de instalar nada.
+
+------------------------------------------------------------
+2. CONTROLES
+------------------------------------------------------------
+* Moverse:               W, A, S, D
+* Apuntar:               Mover el Ratón (Retícula en pantalla)
+* Disparar:              Clic Izquierdo
+* Linterna (ON/OFF):     F
+* Recargar arma:         R
+* Esquiva / Dash:        Barra Espaciadora (Espacio)
+* Interactuar / Recoger: E
+* Seleccionar Pistola:   Tecla 1
+* Seleccionar Escopeta:  Tecla 2
+* Seleccionar Rifle:     Tecla 3
+* Cambiar arma rápido:   Rueda del Ratón
+* Pausa / Ajustes:       Escape (ESC)
+
+------------------------------------------------------------
+3. MODOS DE JUEGO
+------------------------------------------------------------
+* MODO HISTORIA (Campaña):
+  10 capítulos completos a través de la Mansión Siegman,
+  los subterráneos, el laboratorio y el patio exterior.
+  Descubre el trágico destino de la familia Siegman.
+
+* MODO SUPERVIVENCIA:
+  Oleadas continuas de zombis y mutantes. Gana dinero por
+  cada baja para comprar munición, botiquines y desbloquear
+  armas pesadas en el terminal central.
+
+* SISTEMA DE TALENTOS (Perks Siegman):
+  Desbloquea hasta 10 ventajas tácticas completando capítulos.
+  Equipa hasta 3 mejoras simultáneas tanto en Campaña como en
+  Supervivencia para adaptar tu estilo de juego.
+
+------------------------------------------------------------
+¡Sobrevive a la noche en la Mansión Siegman!
+============================================================

@@ -1,7 +1,7 @@
 # The Last Siegman
 
 <p align="center">
-  <img src="media/icon.jpg" alt="The Last Siegman Cover" width="320"/>
+  <img src="media/icon.png" alt="The Last Siegman Cover" width="320"/>
 </p>
 
 <p align="center">

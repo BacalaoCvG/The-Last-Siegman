@@ -49,6 +49,7 @@ Avanza a través de salones en penumbra, laboratorios subterráneos, túneles de
   * **Pistola 9mm:** Precisa y confiable, ideal para conservar cartuchos.
   * **Escopeta de Cañón Doble:** Destructiva a corta distancia, ideal para dispersar multitudes.
   * **Rifle de Asalto Táctico:** Potencia de fuego continua para neutralizar amenazas acorazadas.
+* 🏷️ **Nombres de Objetos Flotantes:** Opción configurable en el menú de Ajustes para mostrar rótulos con los nombres de armas, llaves, notas y municiones directamente en el suelo.
 * ⚡ **Mecánicas Tácticas:** Linterna con batería administrable, dash / esquiva de emergencia con enfriamiento visual y retícula de puntería personalizada.
 * 🎵 **Diseño Sonoro y Visual Retro:** Gráficos pixel-art detallados, iluminación 2D en tiempo real y efectos de sonido viscerales.
 

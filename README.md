@@ -6,15 +6,16 @@
 
 <p align="center">
   <b>Un intenso Survival Horror 2D retro ambientado en la siniestra Mansión Siegman.</b><br>
-  <i>Desarrollado en Godot Engine 4. Compatible con Windows 10 y Windows 11.</i>
+  <i>Desarrollado en Godot Engine 4. Compatible con Windows (10/11) y Linux (x86_64 nativo).</i>
 </p>
 
 ---
 
-## 📥 Descarga y Cómo Jugar (Windows)
+## 📥 Descarga y Cómo Jugar
 
+### 🪟 Windows (10 / 11)
 1. **Descarga el juego:**
-   * Haz clic para descargar: [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) *(85.1 MB)* o entra en la pestaña [**Releases**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases).
+   * Haz clic para descargar: [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) *(85.5 MB)* o entra en la pestaña [**Releases**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases).
 2. **Descomprime el archivo ZIP:**
    * Haz clic derecho sobre el archivo descargado y selecciona **Extraer todo...** (o usa WinRAR / 7-Zip).
 3. **¡A jugar!:**
@@ -28,6 +29,21 @@
 > **Aviso de Windows Defender / SmartScreen:**
 > Al ser un juego independiente sin un certificado corporativo de pago ($400/año), Windows SmartScreen puede mostrar una pantalla preventiva azul (*"Windows protegió su PC"*).
 > Para ejecutar el juego, haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"**. El juego es 100% seguro y libre de malware.
+
+### 🐧 Linux (x86_64 Nativo)
+1. **Descarga el juego:**
+   * Haz clic para descargar: [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) *(30.6 MB)*.
+2. **Descomprime el archivo:**
+   ```bash
+   tar -xzvf The_Last_Siegman_v1.0.0_Linux.tar.gz
+   cd The_Last_Siegman_Linux
+   ```
+   *(También puedes extraerlo haciendo clic derecho → **Extraer aquí** en tu gestor de archivos).*
+3. **¡A jugar!:**
+   ```bash
+   ./The_Last_Siegman.x86_64
+   ```
+   * *(O ejecuta `./jugar.sh`). El archivo ya incluye permisos de ejecución. Funciona de forma nativa con OpenGL (X11/Wayland) sin necesidad de Wine ni Proton.*
 
 
 ---
@@ -93,7 +109,7 @@ Avanza a través de salones en penumbra, laboratorios subterráneos, túneles de
 
 ## 💻 Requisitos del Sistema
 
-* **Sistema Operativo:** Windows 10 / Windows 11 (64-bit)
+* **Sistema Operativo:** Windows 10 / Windows 11 (64-bit) o Linux (x86_64, Ubuntu/Debian/Fedora/Arch/SteamOS)
 * **Procesador:** Intel Core i3 o AMD equivalente (o superior)
 * **Memoria RAM:** 2 GB
 * **Gráficos:** Gráfica integrada o dedicada compatible con OpenGL 3.3+ / Vulkan Compatibility

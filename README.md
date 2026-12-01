@@ -30,20 +30,27 @@
 > Al ser un juego independiente sin un certificado corporativo de pago ($400/año), Windows SmartScreen puede mostrar una pantalla preventiva azul (*"Windows protegió su PC"*).
 > Para ejecutar el juego, haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"**. El juego es 100% seguro y libre de malware.
 
-### 🐧 Linux (x86_64 Nativo)
-1. **Descarga el juego:**
-   * Haz clic para descargar: [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) *(30.6 MB)*.
-2. **Descomprime el archivo:**
+### 🐧 Linux (Instalador como App con Icono)
+
+#### Opción 1: Ubuntu / Debian / Linux Mint / Pop!_OS *(Recomendado - Sin comandos)*
+1. **Descarga el instalador `.deb`:**
+   * Haz clic para descargar: [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) *(31.4 MB)*.
+2. **Instálalo como una app normal:**
+   * Haz **doble clic** sobre el archivo `.deb` descargado y pulsa **Instalar** (se abrirá el Centro de Aplicaciones / GDebi / Discover).
+   * *(Opcional por terminal: `sudo apt install ./The_Last_Siegman_v1.0.0_amd64.deb`)*.
+3. **¡A jugar!:**
+   * Aparecerá directamente en tu **Menú de Aplicaciones** con el logo oficial de **The Last Siegman**, igual que cualquier juego o programa nativo. Puedes anclarlo a tu barra/dock y desinstalarlo desde la tienda de aplicaciones.
+
+#### Opción 2: Otras distribuciones (Fedora / Arch / SteamOS / Portátil)
+1. **Descarga el paquete universal:**
+   * [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) *(31.3 MB)*.
+2. **Descomprime e instala el acceso con logo en tu menú (sin sudo):**
    ```bash
    tar -xzvf The_Last_Siegman_v1.0.0_Linux.tar.gz
    cd The_Last_Siegman_Linux
+   ./Instalar_App.sh
    ```
-   *(También puedes extraerlo haciendo clic derecho → **Extraer aquí** en tu gestor de archivos).*
-3. **¡A jugar!:**
-   ```bash
-   ./The_Last_Siegman.x86_64
-   ```
-   * *(O ejecuta `./jugar.sh`). El archivo ya incluye permisos de ejecución. Funciona de forma nativa con OpenGL (X11/Wayland) sin necesidad de Wine ni Proton.*
+   * Tras ejecutarlo una vez, **The Last Siegman** aparecerá con su icono en tu menú de aplicaciones (y puedes borrar la carpeta extraída si quieres). Para desinstalarlo, ejecuta `./Desinstalar_App.sh`.
 
 
 ---

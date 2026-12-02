@@ -1,0 +1,24 @@
+============================================================
+         THE LAST SIEGMAN - GUÍA DE JUEGO (LINUX)
+============================================================
+
+RECOMENDADO PARA UBUNTU / DEBIAN / LINUX MINT / POP!_OS:
+  Descarga el instalador .deb (The_Last_Siegman_v1.0.0_amd64.deb),
+  haz doble clic sobre él y pulsa "Instalar". El juego aparecerá
+  en tu Menú de Aplicaciones con su icono oficial como cualquier
+  otra aplicación normal.
+
+------------------------------------------------------------
+PARA OTRAS DISTRIBUCIONES (Fedora, Arch, SteamOS, etc.):
+------------------------------------------------------------
+1. Para instalarlo como aplicación con su icono en tu menú:
+     ./Instalar_App.sh
+   (No requiere sudo; instala el acceso directo y el icono
+   en tu menú de aplicaciones de usuario).
+
+2. O para ejecutarlo en modo portátil sin instalar nada:
+     ./The_Last_Siegman.x86_64
+
+3. Para desinstalar el acceso directo instalado con el script:
+     ./Desinstalar_App.sh
+============================================================

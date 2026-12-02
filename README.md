@@ -13,9 +13,17 @@
 
 ## 📥 Descarga y Cómo Jugar
 
+| Plataforma | Descarga Directa | Formato | Tamaño |
+|---|---|---|---|
+| 🪟 **Windows (10 / 11)** | [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) | ZIP portable (`.exe`) | 85.5 MB |
+| 🐧 **Linux (Ubuntu / Debian / Mint / Pop!_OS)** | [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) | Instalador App (`.deb`) | 31.4 MB |
+| 🐧 **Linux (Fedora / Arch / SteamOS / Otros)** | [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) | Paquete universal + instalador | 31.3 MB |
+
+> También puedes ver todas las descargas y notas de versión en la pestaña [**Releases**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases).
+
 ### 🪟 Windows (10 / 11)
 1. **Descarga el juego:**
-   * Haz clic para descargar: [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) *(85.5 MB)* o entra en la pestaña [**Releases**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases).
+   * Haz clic en [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) *(85.5 MB)*.
 2. **Descomprime el archivo ZIP:**
    * Haz clic derecho sobre el archivo descargado y selecciona **Extraer todo...** (o usa WinRAR / 7-Zip).
 3. **¡A jugar!:**
@@ -83,17 +91,18 @@ Avanza a través de salones en penumbra, laboratorios subterráneos, túneles de
 | Acción | Control |
 |---|---|
 | **Moverse** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> |
+| **Correr / Esprintar** | <kbd>Shift</kbd> |
 | **Apuntar** | Mover el **Ratón** |
 | **Disparar** | **Clic Izquierdo** |
 | **Linterna (Encender/Apagar)** | <kbd>F</kbd> |
 | **Recargar** | <kbd>R</kbd> |
 | **Esquiva / Dash táctico** | <kbd>Espacio</kbd> |
 | **Interactuar / Recoger objetos** | <kbd>E</kbd> |
-| **Pistola 9mm** | Tecla <kbd>1</kbd> |
-| **Escopeta** | Tecla <kbd>2</kbd> |
-| **Rifle de Asalto** | Tecla <kbd>3</kbd> |
-| **Cambio rápido de arma** | Rueda del Ratón |
-| **Pausa / Menú de Opciones** | <kbd>Escape</kbd> |
+| **Inventario completo** | <kbd>TAB</kbd> |
+| **Diario de Archivos** | <kbd>J</kbd> |
+| **Pistola / Escopeta / Rifle** | <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> |
+| **Cambio rápido de arma** | <kbd>Q</kbd> o Rueda del Ratón |
+| **Pausa / Menú de Ajustes** | <kbd>Escape</kbd> |
 
 ---
 

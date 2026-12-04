@@ -90,18 +90,18 @@ Avanza a través de salones en penumbra, laboratorios subterráneos, túneles de
 
 | Acción | Control |
 |---|---|
-| **Moverse** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> |
+| **Moverse** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> o Flechas |
 | **Correr / Esprintar** | <kbd>Shift</kbd> |
-| **Apuntar** | Mover el **Ratón** |
-| **Disparar** | **Clic Izquierdo** |
-| **Linterna (Encender/Apagar)** | <kbd>F</kbd> |
-| **Recargar** | <kbd>R</kbd> |
 | **Esquiva / Dash táctico** | <kbd>Espacio</kbd> |
-| **Interactuar / Recoger objetos** | <kbd>E</kbd> |
-| **Inventario completo** | <kbd>TAB</kbd> |
-| **Diario de Archivos** | <kbd>J</kbd> |
-| **Pistola / Escopeta / Rifle** | <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> |
-| **Cambio rápido de arma** | <kbd>Q</kbd> o Rueda del Ratón |
+| **Apuntar** | Mover el **Ratón** |
+| **Disparar** | **Clic Izquierdo** *(mantener con el Fusil)* |
+| **Cambiar de arma** | <kbd>Q</kbd> *(Pistola 9mm / Escopeta / Fusil)* |
+| **Recargar** | <kbd>R</kbd> *(o reiniciar capítulo al morir)* |
+| **Linterna (Encender/Apagar)** | <kbd>F</kbd> |
+| **Interactuar / Recoger / Diálogos** | <kbd>E</kbd> |
+| **Usar objeto rápido (Inventario)** | Teclas <kbd>1</kbd> – <kbd>5</kbd> |
+| **Inventario completo** | <kbd>TAB</kbd> *(Clic Izq: usar · Clic Der: descartar)* |
+| **Diario de Archivos (Lore)** | <kbd>J</kbd> |
 | **Pausa / Menú de Ajustes** | <kbd>Escape</kbd> |
 
 ---

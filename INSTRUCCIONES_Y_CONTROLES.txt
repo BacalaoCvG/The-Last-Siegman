@@ -24,17 +24,18 @@ Para iniciar el juego:
 ------------------------------------------------------------
 2. CONTROLES
 ------------------------------------------------------------
-* Moverse:               W, A, S, D
-* Apuntar:               Mover el Ratón (Retícula en pantalla)
-* Disparar:              Clic Izquierdo
-* Linterna (ON/OFF):     F
-* Recargar arma:         R
+* Moverse:               W, A, S, D (o Flechas)
+* Correr / Esprintar:    Shift
 * Esquiva / Dash:        Barra Espaciadora (Espacio)
-* Interactuar / Recoger: E
-* Seleccionar Pistola:   Tecla 1
-* Seleccionar Escopeta:  Tecla 2
-* Seleccionar Rifle:     Tecla 3
-* Cambiar arma rápido:   Rueda del Ratón
+* Apuntar:               Mover el Ratón (Retícula en pantalla)
+* Disparar:              Clic Izquierdo (mantener con el Fusil)
+* Cambiar de arma:       Q (alterna Pistola / Escopeta / Fusil)
+* Recargar arma:         R (o reiniciar capítulo al morir)
+* Linterna (ON/OFF):     F
+* Interactuar / Recoger: E (y avanzar diálogos con E/Espacio/Enter)
+* Ranuras rápidas:       Teclas 1 - 5 (usar objetos rápidos)
+* Inventario completo:   TAB (Clic Izq: usar | Clic Der: descartar)
+* Diario de Archivos:    J
 * Pausa / Ajustes:       Escape (ESC)
 
 ------------------------------------------------------------

@@ -21,4 +21,21 @@ PARA OTRAS DISTRIBUCIONES (Fedora, Arch, SteamOS, etc.):
 
 3. Para desinstalar el acceso directo instalado con el script:
      ./Desinstalar_App.sh
+
+------------------------------------------------------------
+CONTROLES
+------------------------------------------------------------
+* Moverse:               W, A, S, D (o Flechas)
+* Correr / Esprintar:    Shift
+* Esquiva / Dash:        Barra Espaciadora (Espacio)
+* Apuntar:               Mover el Ratón
+* Disparar:              Clic Izquierdo (mantener con el Fusil)
+* Cambiar de arma:       Q (alterna Pistola / Escopeta / Fusil)
+* Recargar arma:         R (o reiniciar capítulo al morir)
+* Linterna (ON/OFF):     F
+* Interactuar / Recoger: E (y avanzar diálogos con E/Espacio/Enter)
+* Ranuras rápidas:       Teclas 1 - 5 (usar objetos rápidos)
+* Inventario completo:   TAB (Clic Izq: usar | Clic Der: descartar)
+* Diario de Archivos:    J
+* Pausa / Ajustes:       Escape (ESC)
 ============================================================

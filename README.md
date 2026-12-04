@@ -23,17 +23,17 @@
 
 | Platform | Direct Download | Format | Size |
 |---|---|---|---|
-| 🪟 **Windows (10 / 11)** | [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) | Portable ZIP (`.exe`) | 85.6 MB |
-| 🐧 **Linux (Ubuntu / Debian / Mint / Pop!_OS)** | [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) | App Installer (`.deb`) | 24.5 MB |
-| 🐧 **Linux (Fedora / openSUSE / Nobara / RHEL)** | [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) | App Installer (`.rpm`) | 24.5 MB |
-| 🐧 **Linux (Arch / SteamOS / Portable)** | [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) | Universal Package + Installer | 31.4 MB |
+| 🪟 **Windows (10 / 11)** | [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/BacalaoCvG/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) | Portable ZIP (`.exe`) | 85.6 MB |
+| 🐧 **Linux (Ubuntu / Debian / Mint / Pop!_OS)** | [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/BacalaoCvG/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) | App Installer (`.deb`) | 24.5 MB |
+| 🐧 **Linux (Fedora / openSUSE / Nobara / RHEL)** | [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/BacalaoCvG/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) | App Installer (`.rpm`) | 24.5 MB |
+| 🐧 **Linux (Arch / SteamOS / Portable)** | [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/BacalaoCvG/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) | Universal Package + Installer | 31.4 MB |
 
-> You can also view all downloads and release notes on the [**Releases**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases) page.  
+> You can also view all downloads and release notes on the [**Releases**](https://github.com/BacalaoCvG/The-Last-Siegman/releases) page.  
 > Printable text guides: [Game Guide & Controls](docs/INSTRUCTIONS_AND_CONTROLS_EN.txt) · [Linux Installation Guide](docs/INSTRUCTIONS_LINUX_EN.txt)
 
 ### 🪟 Windows (10 / 11)
 1. **Download the game:**
-   * Click [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) *(85.6 MB)*.
+   * Click [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/BacalaoCvG/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) *(85.6 MB)*.
 2. **Extract the ZIP archive:**
    * Right-click the downloaded file and select **Extract All...** (or use WinRAR / 7-Zip).
 3. **Play!:**
@@ -52,7 +52,7 @@
 
 #### Option 1: Ubuntu / Debian / Linux Mint / Pop!_OS *(Recommended - No terminal needed)*
 1. **Download the `.deb` installer:**
-   * Click to download: [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) *(24.5 MB)*.
+   * Click to download: [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/BacalaoCvG/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) *(24.5 MB)*.
 2. **Install it like a regular app:**
    * **Double-click** the downloaded `.deb` file and click **Install** (opens Software Center / GDebi / Discover).
    * *(Optional via terminal: `sudo apt install ./The_Last_Siegman_v1.0.0_amd64.deb`)*.
@@ -61,7 +61,7 @@
 
 #### Option 2: Fedora / openSUSE / Nobara / RHEL *(Native `.rpm` package)*
 1. **Download the `.rpm` installer:**
-   * Click to download: [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) *(24.5 MB)*.
+   * Click to download: [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/BacalaoCvG/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) *(24.5 MB)*.
 2. **Install it like a regular app:**
    * **Double-click** the `.rpm` file to open it in GNOME Software / Discover, or install via terminal:
      ```bash
@@ -75,7 +75,7 @@
 
 #### Option 3: Other Distros (Arch / SteamOS / Portable)
 1. **Download the universal archive:**
-   * [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) *(31.4 MB)*.
+   * [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/BacalaoCvG/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) *(31.4 MB)*.
 2. **Extract and install the desktop shortcut with icon (no `sudo` needed):**
    ```bash
    tar -xzvf The_Last_Siegman_v1.0.0_Linux.tar.gz

@@ -105,6 +105,7 @@ Fight your way through shadowed halls, underground labs, drainage tunnels, and i
   * **12-Gauge Shotgun:** Devastating at close range, built to scatter crowds.
   * **5.56mm Assault Rifle:** Sustained full-auto firepower to shred armored threats.
 * 🏷️ **Floating Item Names:** Toggleable option in Settings to display item labels directly above weapons, keys, notes, and ammo on the ground.
+* 🎮 **Full Gamepad & Keyboard/Mouse Support:** Play seamlessly with Xbox, PlayStation, Switch Pro, or Steam Deck controllers (twin-stick movement/aiming and menu navigation) or classic Keyboard & Mouse.
 * ⚡ **Tactical Mechanics:** Battery-managed flashlight, quick dash/dodge with visual cooldown, and customizable precision crosshair.
 * 🎵 **Retro Visual & Sound Design:** Detailed pixel-art sprites, real-time 2D lighting, and visceral sound effects.
 
@@ -112,21 +113,21 @@ Fight your way through shadowed halls, underground labs, drainage tunnels, and i
 
 ## 🎮 Controls
 
-| Action | Control |
-|---|---|
-| **Move** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or Arrow Keys |
-| **Run / Sprint** | <kbd>Shift</kbd> |
-| **Tactical Dodge / Dash** | <kbd>Space</kbd> |
-| **Aim** | Move **Mouse** |
-| **Fire** | **Left Click** *(hold for Assault Rifle)* |
-| **Switch Weapon** | <kbd>Q</kbd> *(9mm Revolver / Shotgun / Rifle)* |
-| **Reload** | <kbd>R</kbd> *(or restart chapter on death)* |
-| **Flashlight (On/Off)** | <kbd>F</kbd> |
-| **Interact / Pick Up / Dialogue** | <kbd>E</kbd> |
-| **Quick Use Slot (Inventory)** | Keys <kbd>1</kbd> – <kbd>5</kbd> |
-| **Full Inventory** | <kbd>TAB</kbd> *(Left Click: use · Right Click: discard)* |
-| **Archive Diary (Lore)** | <kbd>J</kbd> |
-| **Pause / Settings Menu** | <kbd>Escape</kbd> |
+| Action | Keyboard & Mouse | Gamepad *(Xbox / PlayStation)* |
+|---|---|---|
+| **Move** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or Arrow Keys | **Left Stick** / **D-Pad** |
+| **Run / Sprint** | <kbd>Shift</kbd> | **LT / L2** *(or L3)* |
+| **Tactical Dodge / Dash** | <kbd>Space</kbd> | **B** / **○ Circle** |
+| **Aim** | Move **Mouse** | **Right Stick** |
+| **Fire** | **Left Click** *(hold for Rifle)* | **RT / R2** |
+| **Switch Weapon** | <kbd>Q</kbd> *(9mm / Shotgun / Rifle)* | **Y** / **△ Triangle** |
+| **Reload** | <kbd>R</kbd> *(or restart on death)* | **X** / **□ Square** |
+| **Flashlight (On/Off)** | <kbd>F</kbd> | **LB / L1** |
+| **Interact / Pick Up / Dialogue** | <kbd>E</kbd> | **A** / **✕ Cross** |
+| **Quick Use Slot / Heal** | Keys <kbd>1</kbd> – <kbd>5</kbd> | **RB / R1** *(auto medkit / battery)* |
+| **Full Inventory** | <kbd>TAB</kbd> *(L-Click: use · R-Click: drop)* | **Back / Share** *(X/□: drop · B/○: close)* |
+| **Archive Diary (Lore)** | <kbd>J</kbd> | Pause Menu -> **Archives** |
+| **Pause / Settings Menu** | <kbd>Escape</kbd> | **Start / Menu** *(B/○ to close)* |
 
 ---
 

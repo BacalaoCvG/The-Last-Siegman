@@ -25,19 +25,19 @@ PARA OTRAS DISTRIBUCIONES (Fedora, Arch, SteamOS, etc.):
 ------------------------------------------------------------
 CONTROLES
 ------------------------------------------------------------
-* Moverse:               W, A, S, D (o Flechas)
-* Correr / Esprintar:    Shift
-* Esquiva / Dash:        Barra Espaciadora (Espacio)
-* Apuntar:               Mover el Ratón
-* Disparar:              Clic Izquierdo (mantener con el Fusil)
-* Cambiar de arma:       Q (alterna Pistola / Escopeta / Fusil)
-* Recargar arma:         R (o reiniciar capítulo al morir)
-* Linterna (ON/OFF):     F
-* Interactuar / Recoger: E (y avanzar diálogos con E/Espacio/Enter)
-* Ranuras rápidas:       Teclas 1 - 5 (usar objetos rápidos)
-* Inventario completo:   TAB (Clic Izq: usar | Clic Der: descartar)
-* Diario de Archivos:    J
-* Pausa / Ajustes:       Escape (ESC)
+* Moverse:               WASD / Flechas |  Stick Izquierdo / Cruceta
+* Correr / Esprintar:    Shift          |  LT / L2 (o L3)
+* Esquiva / Dash:        Espacio        |  B / Circulo
+* Apuntar:               Raton          |  Stick Derecho
+* Disparar:              Clic Izq       |  RT / R2 (mantener con Fusil)
+* Cambiar arma:          Q              |  Y / Triangulo (9mm/Escopeta/Fusil)
+* Recargar:              R              |  X / Cuadrado (o reiniciar al morir)
+* Linterna (ON/OFF):     F              |  LB / L1
+* Interactuar / Recoger: E              |  A / Cruz (tambien avanza dialogos)
+* Ranuras rapidas:       Teclas 1 - 5   |  RB / R1 (botiquin o pila auto)
+* Inventario completo:   TAB            |  Back / Share (X: tirar | B: cerrar)
+* Diario de Archivos:    J              |  Menu Pausa -> Diario de Archivos
+* Pausa / Ajustes:       Escape (ESC)   |  Start / Menu (B: cerrar)
 
 ------------------------------------------------------------
 IDIOMAS DISPONIBLES (Configuración / ESC):

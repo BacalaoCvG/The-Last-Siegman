@@ -32,19 +32,19 @@ OTHER DISTROS (Arch, SteamOS, Portable .tar.gz)
 ------------------------------------------------------------
 CONTROLS & LANGUAGES
 ------------------------------------------------------------
-* Move:                  W, A, S, D (or Arrow Keys)
-* Run / Sprint:          Shift
-* Dodge / Dash:          Spacebar
-* Aim:                   Move Mouse
-* Fire:                  Left Click (hold for Assault Rifle)
-* Switch Weapon:         Q (cycles Pistol / Shotgun / Rifle)
-* Reload Weapon:         R (or restart chapter on death)
-* Flashlight (ON/OFF):   F
-* Interact / Pick up:    E (advance dialogue with E/Space/Enter)
-* Quick Inventory Slots: Keys 1 - 5
-* Full Inventory:        TAB (Left Click: use | Right Click: drop)
-* Archive Diary (Lore):  J
-* Pause / Settings:      Escape (ESC)
+* Move:                  WASD / Arrows  |  Left Stick / D-Pad
+* Run / Sprint:          Shift          |  LT / L2 (or L3)
+* Dodge / Dash:          Spacebar       |  B / Circle
+* Aim:                   Move Mouse     |  Right Stick
+* Fire:                  Left Click     |  RT / R2 (hold for Rifle)
+* Switch Weapon:         Q              |  Y / Triangle (9mm/Shotgun/Rifle)
+* Reload Weapon:         R              |  X / Square (or restart on death)
+* Flashlight (ON/OFF):   F              |  LB / L1
+* Interact / Pick up:    E              |  A / Cross (advances dialogue too)
+* Quick Inventory Slots: Keys 1 - 5     |  RB / R1 (auto medkit / battery)
+* Full Inventory:        TAB            |  Back / Share (X: drop | B: close)
+* Archive Diary (Lore):  J              |  Pause Menu -> Archives
+* Pause / Settings:      Escape (ESC)   |  Start / Menu (B: close)
 
 AVAILABLE LANGUAGES (Settings / ESC):
 English, Español, Português & Français.

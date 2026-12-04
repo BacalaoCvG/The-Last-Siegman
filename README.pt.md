@@ -105,6 +105,7 @@ Avance por salões sombrios, laboratórios subterrâneos, túneis de drenagem e 
   * **Espingarda Calibre 12:** Destrutiva a curta distância, ideal para dispersar multidões.
   * **Fuzil de Assalto 5.56mm:** Poder de fogo automático contínuo para neutralizar ameaças blindadas.
 * 🏷️ **Nomes de Itens Flutuantes:** Opção configurável nas Configurações para exibir rótulos com os nomes de armas, chaves, notas e munições diretamente no chão.
+* 🎮 **Suporte Completo a Controle e Teclado/Mouse:** Jogue com controles Xbox, PlayStation, Switch Pro ou Steam Deck (twin-stick e navegação completa pelos menus) ou Teclado e Mouse.
 * ⚡ **Mecânicas Táticas:** Lanterna com gerenciamento de bateria, dash/esquiva rápida com recarga visual e mira de precisão personalizável.
 * 🎵 **Design Visual e Sonoro Retrô:** Gráficos em pixel-art detalhados, iluminação 2D em tempo real e efeitos sonoros viscerais.
 
@@ -112,21 +113,21 @@ Avance por salões sombrios, laboratórios subterrâneos, túneis de drenagem e 
 
 ## 🎮 Controles
 
-| Ação | Controle |
-|---|---|
-| **Mover-se** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> ou Setas |
-| **Correr / Disparar corrida** | <kbd>Shift</kbd> |
-| **Esquiva / Dash tático** | <kbd>Espaço</kbd> |
-| **Mirar** | Mover o **Mouse** |
-| **Atirar** | **Clique Esquerdo** *(segurar com o Fuzil)* |
-| **Trocar de arma** | <kbd>Q</kbd> *(Pistola 9mm / Espingarda / Fuzil)* |
-| **Recarregar** | <kbd>R</kbd> *(ou reiniciar capítulo ao morrer)* |
-| **Lanterna (Ligar/Desligar)** | <kbd>F</kbd> |
-| **Interagir / Pegar / Diálogos** | <kbd>E</kbd> |
-| **Usar slot rápido (Inventário)** | Teclas <kbd>1</kbd> – <kbd>5</kbd> |
-| **Inventário completo** | <kbd>TAB</kbd> *(Clique Esq: usar · Clique Dir: descartar)* |
-| **Diário de Arquivos (Lore)** | <kbd>J</kbd> |
-| **Pausa / Menu de Configurações** | <kbd>Escape</kbd> |
+| Ação | Teclado e Mouse | Controle *(Xbox / PlayStation)* |
+|---|---|---|
+| **Mover-se** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> ou Setas | **Analógico Esquerdo** / **D-Pad** |
+| **Correr / Sprint** | <kbd>Shift</kbd> | **LT / L2** *(ou L3)* |
+| **Esquiva / Dash tático** | <kbd>Espaço</kbd> | **B** / **○ Círculo** |
+| **Mirar** | Mover o **Mouse** | **Analógico Direito** |
+| **Atirar** | **Clique Esquerdo** *(segurar com Fuzil)* | **RT / R2** |
+| **Trocar de arma** | <kbd>Q</kbd> *(9mm / Espingarda / Fuzil)* | **Y** / **△ Triângulo** |
+| **Recarregar** | <kbd>R</kbd> *(ou reiniciar ao morrer)* | **X** / **□ Quadrado** |
+| **Lanterna (Ligar/Desligar)** | <kbd>F</kbd> | **LB / L1** |
+| **Interagir / Pegar / Diálogos** | <kbd>E</kbd> | **A** / **✕ Cruz** |
+| **Usar slot rápido / Curar** | Teclas <kbd>1</kbd> – <kbd>5</kbd> | **RB / R1** *(kit médico ou pilha)* |
+| **Inventário completo** | <kbd>TAB</kbd> *(Clique Esq: usar · Dir: descartar)* | **Back / Share** *(X/□: descartar · B/○: fechar)* |
+| **Diário de Arquivos (Lore)** | <kbd>J</kbd> | Menu Pausa -> **Arquivos** |
+| **Pausa / Configurações** | <kbd>Escape</kbd> | **Start / Menu** *(B/○ para fechar)* |
 
 ---
 

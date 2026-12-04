@@ -24,19 +24,19 @@ Pour lancer le jeu :
 ------------------------------------------------------------
 2. CONTRÔLES
 ------------------------------------------------------------
-* Se déplacer :          W, A, S, D (ou Flèches)
-* Courir / Sprinter :    Maj (Shift)
-* Esquive / Ruée :       Barre Espace
-* Viser :                Déplacer la Souris (viseur à l'écran)
-* Tirer :                Clic Gauche (maintenir avec le Fusil)
-* Changer d'arme :       Q (Pistolet / Pompe / Fusil)
-* Recharger :            R (ou recommencer le chapitre si mort)
-* Lampe torche (ON/OFF): F
-* Interagir / Ramasser : E (avancer dialogues avec E/Espace/Entrée)
-* Emplacements rapides : Touches 1 - 5
-* Inventaire complet :   TAB (Clic Gauche : utiliser | Clic Droit : jeter)
-* Journal d'Archives :   J
-* Pause / Paramètres :   Échap (ESC)
+* Se deplacer :          WASD / Fleches |  Stick Gauche / Croix (D-Pad)
+* Courir / Sprinter :    Maj (Shift)    |  LT / L2 (ou L3)
+* Esquive / Ruee :       Espace         |  B / Cercle
+* Viser :                Souris         |  Stick Droit
+* Tirer :                Clic Gauche    |  RT / R2 (maintenir avec Fusil)
+* Changer d'arme :       Q              |  Y / Triangle (9mm/Pompe/Fusil)
+* Recharger :            R              |  X / Carre (ou recommencer si mort)
+* Lampe torche (ON/OFF): F              |  LB / L1
+* Interagir / Ramasser : E              |  A / Croix (avance les dialogues)
+* Emplacements rapides : Touches 1 - 5  |  RB / R1 (soin ou pile auto)
+* Inventaire complet :   TAB            |  Back / Share (X: jeter | B: fermer)
+* Journal d'Archives :   J              |  Menu Pause -> Archives
+* Pause / Parametres :   Echap (ESC)    |  Start / Menu (B: fermer)
 
 ------------------------------------------------------------
 3. MODES DE JEU & LANGUES

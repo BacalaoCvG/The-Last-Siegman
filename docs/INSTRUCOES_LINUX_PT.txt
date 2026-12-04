@@ -32,19 +32,19 @@ OUTRAS DISTRIBUIÇÕES (Arch, SteamOS, Portátil .tar.gz)
 ------------------------------------------------------------
 CONTROLES E IDIOMAS
 ------------------------------------------------------------
-* Mover-se:              W, A, S, D (ou Setas)
-* Correr / Disparar:     Shift
-* Esquiva / Dash:        Barra de Espaço
-* Mirar:                 Mover o Mouse
-* Atirar:                Clique Esquerdo (segurar com o Fuzil)
-* Trocar de arma:        Q (alterna Pistola / Espingarda / Fuzil)
-* Recarregar arma:       R (ou reiniciar capítulo ao morrer)
-* Lanterna (ON/OFF):     F
-* Interagir / Pegar:     E (avançar diálogos com E/Espaço/Enter)
-* Slots rápidos:         Teclas 1 - 5
-* Inventário completo:   TAB (Clique Esq: usar | Clique Dir: descartar)
-* Diário de Arquivos:    J
-* Pausa / Configurações: Escape (ESC)
+* Mover-se:              WASD / Setas   |  Analogico Esq. / D-Pad
+* Correr / Sprint:       Shift          |  LT / L2 (ou L3)
+* Esquiva / Dash:        Espaco         |  B / Circulo
+* Mirar:                 Mouse          |  Analogico Direito
+* Atirar:                Clique Esq.    |  RT / R2 (segurar com Fuzil)
+* Trocar arma:           Q              |  Y / Triangulo (9mm/Espingarda/Fuzil)
+* Recarregar:            R              |  X / Quadrado (ou reiniciar ao morrer)
+* Lanterna (ON/OFF):     F              |  LB / L1
+* Interagir / Pegar:     E              |  A / Cruz (tambem avanca dialogos)
+* Slots rapidos:         Teclas 1 - 5   |  RB / R1 (kit medico ou pilha auto)
+* Inventario completo:   TAB            |  Back / Share (X: descartar | B: fechar)
+* Diario de Arquivos:    J              |  Menu Pausa -> Arquivos
+* Pausa / Configuracoes: Escape (ESC)   |  Start / Menu (B: fechar)
 
 IDIOMAS DISPONÍVEIS (Configurações / ESC):
 Português, Español, English e Français.

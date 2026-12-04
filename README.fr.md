@@ -105,6 +105,7 @@ Progressez à travers des couloirs plongés dans la pénombre, des laboratoires 
   * **Fusil à Pompe Calibre 12 :** Dévastateur à courte portée pour disperser les foules.
   * **Fusil d'Assaut 5.56mm :** Puissance de feu automatique continue pour abattre les cibles blindées.
 * 🏷️ **Noms d'Objets Flottants :** Option activable dans les Paramètres pour afficher les libellés d'armes, clés, notes et munitions directement au sol.
+* 🎮 **Support Complet Manette & Clavier/Souris :** Jouez avec manette Xbox, PlayStation, Switch Pro ou Steam Deck (double stick et navigation complète dans les menus) ou Clavier & Souris.
 * ⚡ **Mécaniques Tactiques :** Lampe torche à batterie limitée, ruée/esquive rapide avec temps de récupération visuel et viseur personnalisable.
 * 🎵 **Direction Artistique & Sonore Rétro :** Graphismes pixel-art détaillés, éclairage 2D en temps réel et effets sonores viscéraux.
 
@@ -112,21 +113,21 @@ Progressez à travers des couloirs plongés dans la pénombre, des laboratoires 
 
 ## 🎮 Contrôles
 
-| Action | Touche / Commande |
-|---|---|
-| **Se déplacer** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> ou Flèches |
-| **Courir / Sprinter** | <kbd>Maj (Shift)</kbd> |
-| **Esquive / Ruée tactique** | <kbd>Espace</kbd> |
-| **Viser** | Déplacer la **Souris** |
-| **Tirer** | **Clic Gauche** *(maintenir avec le Fusil d'Assaut)* |
-| **Changer d'arme** | <kbd>Q</kbd> *(Pistolet 9mm / Pompe / Fusil)* |
-| **Recharger** | <kbd>R</kbd> *(ou recommencer le chapitre après la mort)* |
-| **Lampe torche (Allumer/Éteindre)** | <kbd>F</kbd> |
-| **Interagir / Ramasser / Dialogues** | <kbd>E</kbd> |
-| **Emplacement rapide (Inventaire)** | Touches <kbd>1</kbd> – <kbd>5</kbd> |
-| **Inventaire complet** | <kbd>TAB</kbd> *(Clic Gauche : utiliser · Clic Droit : jeter)* |
-| **Journal des Archives (Lore)** | <kbd>J</kbd> |
-| **Pause / Menu Paramètres** | <kbd>Échap (ESC)</kbd> |
+| Action | Clavier & Souris | Manette *(Xbox / PlayStation)* |
+|---|---|---|
+| **Se déplacer** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> ou Flèches | **Stick Gauche** / **Croix (D-Pad)** |
+| **Courir / Sprinter** | <kbd>Maj (Shift)</kbd> | **LT / L2** *(ou L3)* |
+| **Esquive / Ruée tactique** | <kbd>Espace</kbd> | **B** / **○ Cercle** |
+| **Viser** | Déplacer la **Souris** | **Stick Droit** |
+| **Tirer** | **Clic Gauche** *(maintenir avec Fusil)* | **RT / R2** |
+| **Changer d'arme** | <kbd>Q</kbd> *(9mm / Pompe / Fusil)* | **Y** / **△ Triangle** |
+| **Recharger** | <kbd>R</kbd> *(ou recommencer si mort)* | **X** / **□ Carré** |
+| **Lampe torche (Allumer/Éteindre)** | <kbd>F</kbd> | **LB / L1** |
+| **Interagir / Ramasser / Dialogues** | <kbd>E</kbd> | **A** / **✕ Croix** |
+| **Emplacement rapide / Soin** | Touches <kbd>1</kbd> – <kbd>5</kbd> | **RB / R1** *(kit de soin ou pile)* |
+| **Inventaire complet** | <kbd>TAB</kbd> *(Clic G : utiliser · D : jeter)* | **Back / Share** *(X/□ : jeter · B/○ : fermer)* |
+| **Journal des Archives (Lore)** | <kbd>J</kbd> | Menu Pause -> **Archives** |
+| **Pause / Menu Paramètres** | <kbd>Échap (ESC)</kbd> | **Start / Menu** *(B/○ pour fermer)* |
 
 ---
 

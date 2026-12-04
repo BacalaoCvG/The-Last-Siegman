@@ -17,7 +17,8 @@
 |---|---|---|---|
 | 🪟 **Windows (10 / 11)** | [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) | ZIP portable (`.exe`) | 85.5 MB |
 | 🐧 **Linux (Ubuntu / Debian / Mint / Pop!_OS)** | [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) | Instalador App (`.deb`) | 31.4 MB |
-| 🐧 **Linux (Fedora / Arch / SteamOS / Otros)** | [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) | Paquete universal + instalador | 31.3 MB |
+| 🐧 **Linux (Fedora / openSUSE / Nobara / RHEL)** | [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) | Instalador App (`.rpm`) | 24.3 MB |
+| 🐧 **Linux (Arch / SteamOS / Portátil)** | [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) | Paquete universal + instalador | 31.3 MB |
 
 > También puedes ver todas las descargas y notas de versión en la pestaña [**Releases**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases).
 
@@ -49,7 +50,21 @@
 3. **¡A jugar!:**
    * Aparecerá directamente en tu **Menú de Aplicaciones** con el logo oficial de **The Last Siegman**, igual que cualquier juego o programa nativo. Puedes anclarlo a tu barra/dock y desinstalarlo desde la tienda de aplicaciones.
 
-#### Opción 2: Otras distribuciones (Fedora / Arch / SteamOS / Portátil)
+#### Opción 2: Fedora / openSUSE / Nobara / RHEL *(Paquete `.rpm`)*
+1. **Descarga el instalador `.rpm`:**
+   * Haz clic para descargar: [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) *(24.3 MB)*.
+2. **Instálalo como una app normal:**
+   * Haz **doble clic** sobre el `.rpm` descargado para abrirlo con GNOME Software / Discover, o por terminal:
+     ```bash
+     # Fedora / Nobara / RHEL:
+     sudo dnf install ./The_Last_Siegman_v1.0.0_x86_64.rpm
+
+     # openSUSE:
+     sudo zypper install --allow-unsigned-rpm ./The_Last_Siegman_v1.0.0_x86_64.rpm
+     ```
+   * Aparecerá directamente en tu **Menú de Aplicaciones** con el logo oficial de **The Last Siegman**.
+
+#### Opción 3: Otras distribuciones (Arch / SteamOS / Portátil)
 1. **Descarga el paquete universal:**
    * [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) *(31.3 MB)*.
 2. **Descomprime e instala el acceso con logo en tu menú (sin sudo):**

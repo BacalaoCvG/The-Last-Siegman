@@ -1,0 +1,51 @@
+============================================================
+       THE LAST SIEGMAN - GUIDE D'INSTALLATION (LINUX)
+============================================================
+
+RECOMMANDÉ POUR UBUNTU / DEBIAN / LINUX MINT / POP!_OS :
+  Téléchargez l'installeur .deb (The_Last_Siegman_v1.0.0_amd64.deb),
+  double-cliquez dessus et cliquez sur "Installer". Le jeu apparaîtra
+  dans votre Menu d'Applications avec son icône officielle.
+  (Ou en terminal : sudo apt install ./The_Last_Siegman_v1.0.0_amd64.deb)
+
+POUR FEDORA / OPENSUSE / NOBARA / RHEL :
+  Téléchargez l'installeur .rpm (The_Last_Siegman_v1.0.0_x86_64.rpm),
+  double-cliquez dessus ou installez via terminal :
+    Fedora / Nobara / RHEL :
+      sudo dnf install ./The_Last_Siegman_v1.0.0_x86_64.rpm
+    openSUSE :
+      sudo zypper install --allow-unsigned-rpm ./The_Last_Siegman_v1.0.0_x86_64.rpm
+
+------------------------------------------------------------
+AUTRES DISTRIBUTIONS (Arch, SteamOS, Portable .tar.gz)
+------------------------------------------------------------
+1. Pour installer en application avec icône dans votre menu (sans sudo) :
+     ./Instalar_App.sh
+   (Installe le raccourci et l'icône dans votre menu utilisateur.)
+
+2. Ou lancer directement en mode portable sans installation :
+     ./The_Last_Siegman.x86_64
+
+3. Pour désinstaller le raccourci créé par le script :
+     ./Desinstalar_App.sh
+
+------------------------------------------------------------
+CONTRÔLES ET LANGUES
+------------------------------------------------------------
+* Se déplacer :          W, A, S, D (ou Flèches)
+* Courir / Sprinter :    Maj (Shift)
+* Esquive / Ruée :       Barre Espace
+* Viser :                Déplacer la Souris
+* Tirer :                Clic Gauche (maintenir avec le Fusil)
+* Changer d'arme :       Q (Pistolet / Pompe / Fusil)
+* Recharger :            R (ou recommencer le chapitre si mort)
+* Lampe torche (ON/OFF): F
+* Interagir / Ramasser : E (avancer dialogues avec E/Espace/Entrée)
+* Emplacements rapides : Touches 1 - 5
+* Inventaire complet :   TAB (Clic Gauche : utiliser | Clic Droit : jeter)
+* Journal d'Archives :   J
+* Pause / Paramètres :   Échap (ESC)
+
+LANGUES DISPONIBLES (Paramètres / ÉCHAP) :
+Français, English, Español et Português.
+============================================================

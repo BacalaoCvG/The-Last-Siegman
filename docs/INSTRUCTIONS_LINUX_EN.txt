@@ -1,0 +1,51 @@
+============================================================
+          THE LAST SIEGMAN - LINUX INSTALLATION GUIDE
+============================================================
+
+RECOMMENDED FOR UBUNTU / DEBIAN / LINUX MINT / POP!_OS:
+  Download the .deb installer (The_Last_Siegman_v1.0.0_amd64.deb),
+  double-click it, and click "Install". The game will appear in
+  your Applications Menu with its official icon like any native app.
+  (Or run in terminal: sudo apt install ./The_Last_Siegman_v1.0.0_amd64.deb)
+
+FOR FEDORA / OPENSUSE / NOBARA / RHEL:
+  Download the .rpm installer (The_Last_Siegman_v1.0.0_x86_64.rpm),
+  double-click it, or install via terminal:
+    Fedora / Nobara / RHEL:
+      sudo dnf install ./The_Last_Siegman_v1.0.0_x86_64.rpm
+    openSUSE:
+      sudo zypper install --allow-unsigned-rpm ./The_Last_Siegman_v1.0.0_x86_64.rpm
+
+------------------------------------------------------------
+OTHER DISTROS (Arch, SteamOS, Portable .tar.gz)
+------------------------------------------------------------
+1. To install as a desktop app with its menu icon (no sudo):
+     ./Instalar_App.sh
+   (Installs shortcut and icon into your user Applications Menu.)
+
+2. Or launch directly in portable mode without installing:
+     ./The_Last_Siegman.x86_64
+
+3. To uninstall the desktop shortcut installed by the script:
+     ./Desinstalar_App.sh
+
+------------------------------------------------------------
+CONTROLS & LANGUAGES
+------------------------------------------------------------
+* Move:                  W, A, S, D (or Arrow Keys)
+* Run / Sprint:          Shift
+* Dodge / Dash:          Spacebar
+* Aim:                   Move Mouse
+* Fire:                  Left Click (hold for Assault Rifle)
+* Switch Weapon:         Q (cycles Pistol / Shotgun / Rifle)
+* Reload Weapon:         R (or restart chapter on death)
+* Flashlight (ON/OFF):   F
+* Interact / Pick up:    E (advance dialogue with E/Space/Enter)
+* Quick Inventory Slots: Keys 1 - 5
+* Full Inventory:        TAB (Left Click: use | Right Click: drop)
+* Archive Diary (Lore):  J
+* Pause / Settings:      Escape (ESC)
+
+AVAILABLE LANGUAGES (Settings / ESC):
+English, Español, Português & Français.
+============================================================

@@ -1,0 +1,64 @@
+============================================================
+               THE LAST SIEGMAN - GUIA DO JOGO
+============================================================
+
+Bem-vindo a The Last Siegman!
+Survival Horror 2D Retrô ambientado na Mansão Siegman.
+
+------------------------------------------------------------
+1. COMO JOGAR E AVISO DO WINDOWS DEFENDER
+------------------------------------------------------------
+Basta dar um clique duplo em "The Last Siegman.exe".
+O jogo inicia diretamente sem necessidade de instalação.
+
+NOTA SOBRE O WINDOWS DEFENDER / SMARTSCREEN:
+Por ser um jogo independente sem certificado pago de assinatura,
+o Windows SmartScreen pode exibir uma tela azul preventiva:
+"O Windows protegeu o computador - Aplicativo não reconhecido".
+
+Para iniciar o jogo:
+1. Clique em "Mais informações".
+2. Clique no botão "Executar assim mesmo".
+(O jogo é 100% seguro e livre de malware.)
+
+------------------------------------------------------------
+2. CONTROLES
+------------------------------------------------------------
+* Mover-se:              W, A, S, D (ou Setas)
+* Correr / Disparar:     Shift
+* Esquiva / Dash:        Barra de Espaço
+* Mirar:                 Mover o Mouse (mira na tela)
+* Atirar:                Clique Esquerdo (segurar com o Fuzil)
+* Trocar de arma:        Q (alterna Pistola / Espingarda / Fuzil)
+* Recarregar arma:       R (ou reiniciar capítulo ao morrer)
+* Lanterna (ON/OFF):     F
+* Interagir / Pegar:     E (avançar diálogos com E/Espaço/Enter)
+* Slots rápidos:         Teclas 1 - 5
+* Inventário completo:   TAB (Clique Esq: usar | Clique Dir: descartar)
+* Diário de Arquivos:    J
+* Pausa / Configurações: Escape (ESC)
+
+------------------------------------------------------------
+3. MODOS DE JOGO E IDIOMAS
+------------------------------------------------------------
+* MODO CAMPANHA (História):
+  10 capítulos completos pela Mansão Siegman, túneis
+  subterrâneos, laboratórios e área externa. Descubra o
+  trágico destino da família Siegman.
+
+* MODO SOBREVIVÊNCIA:
+  Ondas infinitas de zumbis e mutantes. Ganhe dinheiro por
+  abate para comprar munição, kits médicos e armas pesadas nos
+  terminais centrais.
+
+* SISTEMA DE TALENTOS (Perks Siegman):
+  Desbloqueie até 10 vantagens táticas concluindo capítulos.
+  Equipe até 3 melhorias simultâneas na Campanha e Sobrevivência.
+
+* IDIOMAS DISPONÍVEIS (Configurações / ESC):
+  Português, Español, English e Français (trocável em tempo real
+  nas Configurações do Menu Principal ou no Menu de Pausa).
+
+------------------------------------------------------------
+Sobreviva à noite na Mansão Siegman!
+============================================================

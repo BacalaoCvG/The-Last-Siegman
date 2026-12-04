@@ -1,0 +1,65 @@
+============================================================
+               THE LAST SIEGMAN - GAME GUIDE
+============================================================
+
+Welcome to The Last Siegman!
+Retro 2D Survival Horror set in the Siegman Mansion.
+
+------------------------------------------------------------
+1. HOW TO PLAY & WINDOWS DEFENDER NOTICE
+------------------------------------------------------------
+Simply double-click "The Last Siegman.exe".
+The game launches directly with no installation required.
+
+NOTE ON WINDOWS DEFENDER / SMARTSCREEN:
+Because this is an independent game without a paid corporate
+code-signing certificate, Windows SmartScreen may show a
+preventive blue prompt:
+"Windows protected your PC - Unrecognized app".
+
+To start the game:
+1. Click "More info".
+2. Click the "Run anyway" button.
+(The game is 100% safe and free of malware.)
+
+------------------------------------------------------------
+2. CONTROLS
+------------------------------------------------------------
+* Move:                  W, A, S, D (or Arrow Keys)
+* Run / Sprint:          Shift
+* Dodge / Dash:          Spacebar
+* Aim:                   Move Mouse (on-screen reticle)
+* Fire:                  Left Click (hold for Assault Rifle)
+* Switch Weapon:         Q (cycles Pistol / Shotgun / Rifle)
+* Reload Weapon:         R (or restart chapter on death)
+* Flashlight (ON/OFF):   F
+* Interact / Pick up:    E (advance dialogue with E/Space/Enter)
+* Quick Inventory Slots: Keys 1 - 5
+* Full Inventory:        TAB (Left Click: use | Right Click: drop)
+* Archive Diary (Lore):  J
+* Pause / Settings:      Escape (ESC)
+
+------------------------------------------------------------
+3. GAME MODES & LANGUAGES
+------------------------------------------------------------
+* CAMPAIGN MODE (Story):
+  10 full chapters across the Siegman Mansion, underground
+  tunnels, Bio-Tech labs, and exterior grounds. Uncover the
+  tragic fate of the Siegman family.
+
+* SURVIVAL MODE:
+  Endless waves of zombies and mutants. Earn money per kill
+  to buy ammo, medkits, and heavy weapons at the central
+  terminals.
+
+* TALENTS SYSTEM (Siegman Perks):
+  Unlock up to 10 tactical perks by clearing chapters.
+  Equip up to 3 active perks in both Campaign and Survival.
+
+* AVAILABLE LANGUAGES (Settings / ESC):
+  English, Español, Português & Français (hot-swappable anytime
+  from Main Menu Settings or the Pause Menu).
+
+------------------------------------------------------------
+Survive the night at the Siegman Mansion!
+============================================================

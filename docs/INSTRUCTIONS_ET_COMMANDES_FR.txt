@@ -1,0 +1,64 @@
+============================================================
+               THE LAST SIEGMAN - GUIDE DU JEU
+============================================================
+
+Bienvenue dans The Last Siegman !
+Survival Horror 2D rétro dans le sinistre Manoir Siegman.
+
+------------------------------------------------------------
+1. COMMENT JOUER & AVIS WINDOWS DEFENDER
+------------------------------------------------------------
+Double-cliquez simplement sur "The Last Siegman.exe".
+Le jeu démarre directement sans aucune installation requise.
+
+NOTE SUR WINDOWS DEFENDER / SMARTSCREEN :
+S'agissant d'un jeu indépendant sans certificat payant, Windows
+SmartScreen peut afficher un écran bleu préventif :
+"Windows a protégé votre ordinateur - Application non reconnue".
+
+Pour lancer le jeu :
+1. Cliquez sur "Informations complémentaires".
+2. Cliquez sur "Exécuter quand même".
+(Le jeu est 100 % sûr et sans logiciel malveillant.)
+
+------------------------------------------------------------
+2. CONTRÔLES
+------------------------------------------------------------
+* Se déplacer :          W, A, S, D (ou Flèches)
+* Courir / Sprinter :    Maj (Shift)
+* Esquive / Ruée :       Barre Espace
+* Viser :                Déplacer la Souris (viseur à l'écran)
+* Tirer :                Clic Gauche (maintenir avec le Fusil)
+* Changer d'arme :       Q (Pistolet / Pompe / Fusil)
+* Recharger :            R (ou recommencer le chapitre si mort)
+* Lampe torche (ON/OFF): F
+* Interagir / Ramasser : E (avancer dialogues avec E/Espace/Entrée)
+* Emplacements rapides : Touches 1 - 5
+* Inventaire complet :   TAB (Clic Gauche : utiliser | Clic Droit : jeter)
+* Journal d'Archives :   J
+* Pause / Paramètres :   Échap (ESC)
+
+------------------------------------------------------------
+3. MODES DE JEU & LANGUES
+------------------------------------------------------------
+* MODE CAMPAGNE (Histoire) :
+  10 chapitres complets à travers le Manoir Siegman, les tunnels
+  souterrains, les laboratoires et les extérieurs. Découvrez le
+  destin tragique de la famille Siegman.
+
+* MODE SURVIE :
+  Vagues infinies de zombies et mutants. Gagnez de l'argent à
+  chaque élimination pour acheter munitions, kits de soin et armes
+  lourdes aux terminaux centraux.
+
+* SYSTÈME DE TALENTS (Atouts Siegman) :
+  Débloquez jusqu'à 10 atouts tactiques en terminant les chapitres.
+  Équipez jusqu'à 3 atouts en Campagne comme en Survie.
+
+* LANGUES DISPONIBLES (Paramètres / ÉCHAP) :
+  Français, English, Español et Português (modifiable en direct
+  depuis les Paramètres du Menu Principal ou du Menu Pause).
+
+------------------------------------------------------------
+Survivez à la nuit au Manoir Siegman !
+============================================================

@@ -1,3 +1,11 @@
+<p align="center">
+  🌐 <b>Language:</b>
+  <b>🇺🇸 English</b> &nbsp;|&nbsp;
+  <a href="README.es.md">🇪🇸 Español</a> &nbsp;|&nbsp;
+  <a href="README.pt.md">🇧🇷 Português</a> &nbsp;|&nbsp;
+  <a href="README.fr.md">🇫🇷 Français</a>
+</p>
+
 # The Last Siegman
 
 <p align="center">
@@ -5,56 +13,57 @@
 </p>
 
 <p align="center">
-  <b>Un intenso Survival Horror 2D retro ambientado en la siniestra Mansión Siegman.</b><br>
-  <i>Desarrollado en Godot Engine 4. Compatible con Windows (10/11) y Linux (x86_64 nativo).</i>
+  <b>An intense retro 2D Survival Horror set inside the sinister Siegman Mansion.</b><br>
+  <i>Built with Godot Engine 4. Native builds for Windows (10/11) and Linux (x86_64) — playable in English, Español, Português & Français.</i>
 </p>
 
 ---
 
-## 📥 Descarga y Cómo Jugar
+## 📥 Download & How to Play
 
-| Plataforma | Descarga Directa | Formato | Tamaño |
+| Platform | Direct Download | Format | Size |
 |---|---|---|---|
-| 🪟 **Windows (10 / 11)** | [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) | ZIP portable (`.exe`) | 85.6 MB |
-| 🐧 **Linux (Ubuntu / Debian / Mint / Pop!_OS)** | [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) | Instalador App (`.deb`) | 24.5 MB |
-| 🐧 **Linux (Fedora / openSUSE / Nobara / RHEL)** | [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) | Instalador App (`.rpm`) | 24.5 MB |
-| 🐧 **Linux (Arch / SteamOS / Portátil)** | [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) | Paquete universal + instalador | 31.4 MB |
+| 🪟 **Windows (10 / 11)** | [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) | Portable ZIP (`.exe`) | 85.6 MB |
+| 🐧 **Linux (Ubuntu / Debian / Mint / Pop!_OS)** | [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) | App Installer (`.deb`) | 24.5 MB |
+| 🐧 **Linux (Fedora / openSUSE / Nobara / RHEL)** | [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) | App Installer (`.rpm`) | 24.5 MB |
+| 🐧 **Linux (Arch / SteamOS / Portable)** | [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) | Universal Package + Installer | 31.4 MB |
 
-> También puedes ver todas las descargas y notas de versión en la pestaña [**Releases**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases).
+> You can also view all downloads and release notes on the [**Releases**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases) page.  
+> Printable text guides: [Game Guide & Controls](docs/INSTRUCTIONS_AND_CONTROLS_EN.txt) · [Linux Installation Guide](docs/INSTRUCTIONS_LINUX_EN.txt)
 
 ### 🪟 Windows (10 / 11)
-1. **Descarga el juego:**
-   * Haz clic en [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) *(85.6 MB)*.
-2. **Descomprime el archivo ZIP:**
-   * Haz clic derecho sobre el archivo descargado y selecciona **Extraer todo...** (o usa WinRAR / 7-Zip).
-3. **¡A jugar!:**
-   * Entra en la carpeta extraída y haz doble clic sobre:
+1. **Download the game:**
+   * Click [**The_Last_Siegman_v1.0.0_Windows.zip**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Windows.zip) *(85.6 MB)*.
+2. **Extract the ZIP archive:**
+   * Right-click the downloaded file and select **Extract All...** (or use WinRAR / 7-Zip).
+3. **Play!:**
+   * Open the extracted folder and double-click:
    ```text
    The Last Siegman.exe
    ```
-   * *No requiere instalar ningún programa ni bibliotecas externas. Funciona directamente.*
+   * *No external installers or runtimes required. Runs right out of the box.*
 
 > [!NOTE]
-> **Aviso de Windows Defender / SmartScreen:**
-> Al ser un juego independiente sin un certificado corporativo de pago ($400/año), Windows SmartScreen puede mostrar una pantalla preventiva azul (*"Windows protegió su PC"*).
-> Para ejecutar el juego, haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"**. El juego es 100% seguro y libre de malware.
+> **Windows Defender / SmartScreen Notice:**
+> Because this is an indie game without a paid corporate code-signing certificate ($400/year), Windows SmartScreen may show a preventive blue prompt (*"Windows protected your PC"*).
+> To launch the game, click **"More info"** and then **"Run anyway"**. The game is 100% safe and free of malware.
 
-### 🐧 Linux (Instalador como App con Icono)
+### 🐧 Linux (Native App Installer with Desktop Icon)
 
-#### Opción 1: Ubuntu / Debian / Linux Mint / Pop!_OS *(Recomendado - Sin comandos)*
-1. **Descarga el instalador `.deb`:**
-   * Haz clic para descargar: [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) *(24.5 MB)*.
-2. **Instálalo como una app normal:**
-   * Haz **doble clic** sobre el archivo `.deb` descargado y pulsa **Instalar** (se abrirá el Centro de Aplicaciones / GDebi / Discover).
-   * *(Opcional por terminal: `sudo apt install ./The_Last_Siegman_v1.0.0_amd64.deb`)*.
-3. **¡A jugar!:**
-   * Aparecerá directamente en tu **Menú de Aplicaciones** con el logo oficial de **The Last Siegman**, igual que cualquier juego o programa nativo. Puedes anclarlo a tu barra/dock y desinstalarlo desde la tienda de aplicaciones.
+#### Option 1: Ubuntu / Debian / Linux Mint / Pop!_OS *(Recommended - No terminal needed)*
+1. **Download the `.deb` installer:**
+   * Click to download: [**The_Last_Siegman_v1.0.0_amd64.deb**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_amd64.deb) *(24.5 MB)*.
+2. **Install it like a regular app:**
+   * **Double-click** the downloaded `.deb` file and click **Install** (opens Software Center / GDebi / Discover).
+   * *(Optional via terminal: `sudo apt install ./The_Last_Siegman_v1.0.0_amd64.deb`)*.
+3. **Play!:**
+   * It will appear in your **Applications Menu** with the official **The Last Siegman** icon, just like any native app. You can pin it to your dock or uninstall it from your software store.
 
-#### Opción 2: Fedora / openSUSE / Nobara / RHEL *(Paquete `.rpm`)*
-1. **Descarga el instalador `.rpm`:**
-   * Haz clic para descargar: [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) *(24.5 MB)*.
-2. **Instálalo como una app normal:**
-   * Haz **doble clic** sobre el `.rpm` descargado para abrirlo con GNOME Software / Discover, o por terminal:
+#### Option 2: Fedora / openSUSE / Nobara / RHEL *(Native `.rpm` package)*
+1. **Download the `.rpm` installer:**
+   * Click to download: [**The_Last_Siegman_v1.0.0_x86_64.rpm**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_x86_64.rpm) *(24.5 MB)*.
+2. **Install it like a regular app:**
+   * **Double-click** the `.rpm` file to open it in GNOME Software / Discover, or install via terminal:
      ```bash
      # Fedora / Nobara / RHEL:
      sudo dnf install ./The_Last_Siegman_v1.0.0_x86_64.rpm
@@ -62,94 +71,93 @@
      # openSUSE:
      sudo zypper install --allow-unsigned-rpm ./The_Last_Siegman_v1.0.0_x86_64.rpm
      ```
-   * Aparecerá directamente en tu **Menú de Aplicaciones** con el logo oficial de **The Last Siegman**.
+   * It will appear in your **Applications Menu** with the official **The Last Siegman** icon.
 
-#### Opción 3: Otras distribuciones (Arch / SteamOS / Portátil)
-1. **Descarga el paquete universal:**
+#### Option 3: Other Distros (Arch / SteamOS / Portable)
+1. **Download the universal archive:**
    * [**The_Last_Siegman_v1.0.0_Linux.tar.gz**](https://github.com/carlosvalerogarcia/The-Last-Siegman/releases/download/v1.0.0/The_Last_Siegman_v1.0.0_Linux.tar.gz) *(31.4 MB)*.
-2. **Descomprime e instala el acceso con logo en tu menú (sin sudo):**
+2. **Extract and install the desktop shortcut with icon (no `sudo` needed):**
    ```bash
    tar -xzvf The_Last_Siegman_v1.0.0_Linux.tar.gz
    cd The_Last_Siegman_Linux
    ./Instalar_App.sh
    ```
-   * Tras ejecutarlo una vez, **The Last Siegman** aparecerá con su icono en tu menú de aplicaciones (y puedes borrar la carpeta extraída si quieres). Para desinstalarlo, ejecuta `./Desinstalar_App.sh`.
-
-
----
-
-## 📖 Sinopsis
-
-La Mansión Siegman, una imponente finca aislada durante décadas, oculta un oscuro secreto que amenaza con propagarse más allá de sus muros. Cuando las comunicaciones se cortan y las patrullas desaparecen en las inmediaciones, te adentras en el complejo para descubrir el trágico destino que consumió a la familia Siegman.
-
-Avanza a través de salones en penumbra, laboratorios subterráneos, túneles de drenaje y patios infestados mientras administras cada bala y te enfrentas a abominaciones mutantes.
+   * After running it once, **The Last Siegman** appears with its icon in your application menu (you can delete the extracted folder afterward if you wish). To uninstall, run `./Desinstalar_App.sh`.
 
 ---
 
-## 🕹️ Características Principales
+## 📖 Synopsis
 
-* 🕯️ **Modo Campaña (10 Capítulos):** Una experiencia narrativa de horror clásica con progresión, puzzles tácticos, notas de lore, trampas ambientales y letales combates contra jefes.
-* 🧟 **Modo Supervivencia por Oleadas:** Resiste a hordas incesantes en una arena cerrada. Gana dinero por cada baja para comprar munición, suministros médicos y armas pesadas en el terminal central.
-* 🧬 **Sistema de Talentos Siegman (10 Perks):** Desbloquea ventajas tácticas al completar capítulos y equipa hasta 3 mejoras simultáneas en Campaña y Supervivencia (recarga rápida, resistencia a daño, munición de inicio, esquiva ágil, entre otras).
-* 🌐 **4 Idiomas Completos:** Juega en **Español**, **English**, **Português** o **Français** (selector instantáneo desde *Configuración* o el menú de pausa `ESC`).
-* 🔫 **Arsenal Variado:**
-  * **Pistola 9mm:** Precisa y confiable, ideal para conservar cartuchos.
-  * **Escopeta de Cañón Doble:** Destructiva a corta distancia, ideal para dispersar multitudes.
-  * **Rifle de Asalto Táctico:** Potencia de fuego continua para neutralizar amenazas acorazadas.
-* 🏷️ **Nombres de Objetos Flotantes:** Opción configurable en el menú de Ajustes para mostrar rótulos con los nombres de armas, llaves, notas y municiones directamente en el suelo.
-* ⚡ **Mecánicas Tácticas:** Linterna con batería administrable, dash / esquiva de emergencia con enfriamiento visual y retícula de puntería personalizada.
-* 🎵 **Diseño Sonoro y Visual Retro:** Gráficos pixel-art detallados, iluminación 2D en tiempo real y efectos de sonido viscerales.
+The Siegman Mansion, an imposing estate isolated for decades, hides a dark secret threatening to spill beyond its walls. When communications go dead and patrols vanish nearby, you step into the complex to uncover the tragic fate that consumed the Siegman family.
+
+Fight your way through shadowed halls, underground labs, drainage tunnels, and infested courtyards as you ration every bullet and face mutated abominations.
 
 ---
 
-## 🎮 Controles
+## 🕹️ Key Features
 
-| Acción | Control |
+* 🕯️ **Campaign Mode (10 Chapters):** A classic narrative survival horror experience with chapter progression, tactical puzzles, lore documents, environmental hazards, and deadly boss fights.
+* 🧟 **Wave-Based Survival Mode:** Hold out against relentless hordes inside a closed arena. Earn cash for every kill to buy ammo, medkits, and heavy weapons at the central terminals.
+* 🧬 **Siegman Talents System (10 Perks):** Unlock tactical perks by completing chapters and equip up to 3 active perks simultaneously across both Campaign and Survival (fast reload, damage resistance, starting ammo, agile dash, and more).
+* 🌐 **4 Full Languages:** Play completely translated in **English**, **Español**, **Português**, and **Français** — switch live anytime in *Settings* (`ESC` or Main Menu).
+* 🔫 **Varied Arsenal:**
+  * **9mm Revolver:** Accurate and reliable, ideal for conserving shells.
+  * **12-Gauge Shotgun:** Devastating at close range, built to scatter crowds.
+  * **5.56mm Assault Rifle:** Sustained full-auto firepower to shred armored threats.
+* 🏷️ **Floating Item Names:** Toggleable option in Settings to display item labels directly above weapons, keys, notes, and ammo on the ground.
+* ⚡ **Tactical Mechanics:** Battery-managed flashlight, quick dash/dodge with visual cooldown, and customizable precision crosshair.
+* 🎵 **Retro Visual & Sound Design:** Detailed pixel-art sprites, real-time 2D lighting, and visceral sound effects.
+
+---
+
+## 🎮 Controls
+
+| Action | Control |
 |---|---|
-| **Moverse** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> o Flechas |
-| **Correr / Esprintar** | <kbd>Shift</kbd> |
-| **Esquiva / Dash táctico** | <kbd>Espacio</kbd> |
-| **Apuntar** | Mover el **Ratón** |
-| **Disparar** | **Clic Izquierdo** *(mantener con el Fusil)* |
-| **Cambiar de arma** | <kbd>Q</kbd> *(Pistola 9mm / Escopeta / Fusil)* |
-| **Recargar** | <kbd>R</kbd> *(o reiniciar capítulo al morir)* |
-| **Linterna (Encender/Apagar)** | <kbd>F</kbd> |
-| **Interactuar / Recoger / Diálogos** | <kbd>E</kbd> |
-| **Usar objeto rápido (Inventario)** | Teclas <kbd>1</kbd> – <kbd>5</kbd> |
-| **Inventario completo** | <kbd>TAB</kbd> *(Clic Izq: usar · Clic Der: descartar)* |
-| **Diario de Archivos (Lore)** | <kbd>J</kbd> |
-| **Pausa / Menú de Ajustes** | <kbd>Escape</kbd> |
+| **Move** | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or Arrow Keys |
+| **Run / Sprint** | <kbd>Shift</kbd> |
+| **Tactical Dodge / Dash** | <kbd>Space</kbd> |
+| **Aim** | Move **Mouse** |
+| **Fire** | **Left Click** *(hold for Assault Rifle)* |
+| **Switch Weapon** | <kbd>Q</kbd> *(9mm Revolver / Shotgun / Rifle)* |
+| **Reload** | <kbd>R</kbd> *(or restart chapter on death)* |
+| **Flashlight (On/Off)** | <kbd>F</kbd> |
+| **Interact / Pick Up / Dialogue** | <kbd>E</kbd> |
+| **Quick Use Slot (Inventory)** | Keys <kbd>1</kbd> – <kbd>5</kbd> |
+| **Full Inventory** | <kbd>TAB</kbd> *(Left Click: use · Right Click: discard)* |
+| **Archive Diary (Lore)** | <kbd>J</kbd> |
+| **Pause / Settings Menu** | <kbd>Escape</kbd> |
 
 ---
 
-## 🖼️ Capturas de Pantalla
+## 🖼️ Screenshots
 
 <p align="center">
-  <img src="media/screenshot_1.png" width="45%" />
-  <img src="media/screenshot_2.png" width="45%" />
+  <img src="media/screenshot_1.png" alt="The Last Siegman Screenshot 1" width="45%" />
+  <img src="media/screenshot_2.png" alt="The Last Siegman Screenshot 2" width="45%" />
 </p>
 <p align="center">
-  <img src="media/screenshot_3.png" width="45%" />
-  <img src="media/screenshot_4.png" width="45%" />
+  <img src="media/screenshot_3.png" alt="The Last Siegman Screenshot 3" width="45%" />
+  <img src="media/screenshot_4.png" alt="The Last Siegman Screenshot 4" width="45%" />
 </p>
 <p align="center">
-  <img src="media/screenshot_5.png" width="45%" />
-  <img src="media/screenshot_6.png" width="45%" />
+  <img src="media/screenshot_5.png" alt="The Last Siegman Screenshot 5" width="45%" />
+  <img src="media/screenshot_6.png" alt="The Last Siegman Screenshot 6" width="45%" />
 </p>
 
 ---
 
-## 💻 Requisitos del Sistema
+## 💻 System Requirements
 
-* **Sistema Operativo:** Windows 10 / Windows 11 (64-bit) o Linux (x86_64, Ubuntu/Debian/Fedora/Arch/SteamOS)
-* **Procesador:** Intel Core i3 o AMD equivalente (o superior)
-* **Memoria RAM:** 2 GB
-* **Gráficos:** Gráfica integrada o dedicada compatible con OpenGL 3.3+ / Vulkan Compatibility
-* **Almacenamiento:** 250 MB de espacio disponible
+* **Operating System:** Windows 10 / Windows 11 (64-bit) or Linux (x86_64: Ubuntu / Debian / Fedora / Arch / SteamOS)
+* **Processor:** Intel Core i3 or AMD equivalent (or higher)
+* **Memory:** 2 GB RAM
+* **Graphics:** Integrated or dedicated GPU with OpenGL 3.3+ / Vulkan Compatibility support
+* **Storage:** 250 MB available space
 
 ---
 
-## 🛡️ Licencia y Distribución
+## 🛡️ License & Distribution
 
-* Todos los derechos reservados © The Last Siegman.
-* Esta versión pública contiene el paquete ejecutable compilado para su distribución libre entre jugadores.
+* All rights reserved © The Last Siegman.
+* This public release contains the compiled executable packages for free distribution to players.

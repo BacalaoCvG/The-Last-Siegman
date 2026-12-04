@@ -38,4 +38,8 @@ CONTROLES
 * Inventario completo:   TAB (Clic Izq: usar | Clic Der: descartar)
 * Diario de Archivos:    J
 * Pausa / Ajustes:       Escape (ESC)
+
+------------------------------------------------------------
+IDIOMAS DISPONIBLES (Configuración / ESC):
+Español, English, Português y Français.
 ============================================================

@@ -56,6 +56,10 @@ Para iniciar el juego:
   Equipa hasta 3 mejoras simultáneas tanto en Campaña como en
   Supervivencia para adaptar tu estilo de juego.
 
+* IDIOMAS DISPONIBLES (Configuración):
+  Español, English, Português y Français (cambiable en vivo desde
+  Ajustes en el Menú Principal o en el Menú de Pausa [ESC]).
+
 ------------------------------------------------------------
 ¡Sobrevive a la noche en la Mansión Siegman!
 ============================================================

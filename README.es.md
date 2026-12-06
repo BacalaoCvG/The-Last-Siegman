@@ -14,7 +14,16 @@
 
 <p align="center">
   <b>Un intenso Survival Horror 2D retro ambientado en la siniestra Mansión Siegman.</b><br>
-  <i>Desarrollado en Godot Engine 4. Compatible con Windows (10/11) y Linux (x86_64 nativo) — disponible en Español, English, Português y Français.</i>
+  <i>Desarrollado en Godot Engine 4. Jugable gratis directo en navegador (HTML5) o nativo en Windows (10/11) y Linux (x86_64) — ES / EN / PT / FR.</i>
+</p>
+
+<p align="center">
+  <a href="https://bacalaocvg.itch.io/the-last-siegman"><b>🌐 JUGAR GRATIS EN EL NAVEGADOR (ITCH.IO)</b></a> &nbsp;|&nbsp;
+  <a href="https://youtu.be/aGT85udEqF8"><b>🎬 VER TRÁILER OFICIAL</b></a>
+</p>
+
+<p align="center">
+  <a href="https://bacalaocvg.itch.io/the-last-siegman"><img src="media/gameplay.gif" alt="Gameplay de The Last Siegman" width="540"/></a>
 </p>
 
 ---
